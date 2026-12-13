@@ -5,69 +5,99 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Splitly: Split the Bill</title>
   <meta name="description" content="Scan a restaurant receipt, tap who had what, and everyone pays exactly their share, tax and tip included. No account, nothing leaves your iPhone.">
-  <meta name="theme-color" content="#F5F4F5">
+  <meta name="theme-color" content="#EFEDF0">
   <meta property="og:title" content="Splitly: Split the Bill">
   <meta property="og:description" content="Scan the receipt, tap who had what, and everyone pays exactly their share. No account, nothing leaves your iPhone.">
   <meta property="og:image" content="https://hamlaouiyassine.github.io/splitly-app/assets/img/icon.png">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Doto.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <div class="bloom" aria-hidden="true"></div>
+  <div class="haze" aria-hidden="true"></div>
 
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="./"><img src="assets/img/icon.png" alt=""><span>Splitly</span></a>
-      <nav class="nav" aria-label="Main">
-        <a href="#how" class="hide-sm">How it works</a>
+      <a class="brand" href="./" aria-label="Splitly home"><span class="round"><img src="assets/img/icon.png" alt=""></span><span>Splitly</span></a>
+      <nav class="navpill" aria-label="Main">
+        <a href="./" aria-current="page">Home</a>
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
       </nav>
+      <a class="round lime end" href="support.html#contact" aria-label="Contact support">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg>
+      </a>
     </div>
   </header>
 
   <main>
     <div class="wrap hero">
       <div>
-        <span class="tag"><span class="dot"></span>Coming soon to the App Store</span>
-        <h1>Split the bill <b>in a minute</b></h1>
+        <span class="tag"><i></i>Coming soon to the App Store</span>
+        <h1>Split the bill <em>in a minute</em></h1>
         <p class="lede">Scan the receipt, tap who had what, and everyone pays exactly their share, tax and tip included.</p>
         <div class="actions">
-          <a class="pill lime" href="#how">See how it works</a>
-          <a class="pill ghost" href="privacy.html">Your privacy</a>
+          <a class="btn" href="#how">See how it works <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="btn glass" href="privacy.html">Your privacy <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span></a>
         </div>
       </div>
-      <div class="phones" aria-hidden="true">
-        <img class="phone a" src="assets/img/3-assign.jpg" alt="">
-        <img class="phone b" src="assets/img/1-home.jpg" alt="">
+
+      <div class="stack" aria-label="Example of a dinner split in Splitly" role="img">
+        <div class="row">
+          <div class="fog magenta">
+            <p class="title">Café Jasmin · tonight</p>
+            <div class="inset readout">
+              <div><div class="l">Still to pay</div><div class="v dots">73.819</div></div>
+              <span class="dash"></span>
+              <div><div class="l">Paid</div><div class="v dots">2/4</div></div>
+            </div>
+          </div>
+          <span class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Open</span>
+          <span class="cap lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg>Nudge</span>
+        </div>
+        <div class="fog sage">
+          <p class="title">Sidi Bou Pizza</p>
+          <div class="avatars"><span style="background:#CDEB8F">YO</span><span style="background:#FFA287">Y</span><span style="background:#93CDF5">K</span></div>
+          <div class="flow">
+            <div class="ring" style="width:150px;height:150px;left:-4px;top:-11px"></div>
+            <div class="who">Yasmine</div>
+            <div class="arrow"></div>
+            <div class="to">Paid you back</div>
+          </div>
+        </div>
+        <div class="fog coral">
+          <p class="title">Le Petit Bistro</p>
+          <div class="inset readout" style="margin-top:22px">
+            <div><div class="l">3 Dec</div><div class="v dots">5/5</div></div>
+            <span class="dash"></span>
+            <div><div class="l">Total</div><div class="v dots">166.30</div></div>
+          </div>
+        </div>
       </div>
     </div>
 
     <section id="how">
       <div class="wrap">
-        <p class="eyebrow">How it works</p>
-        <h2>Three steps. <span>No maths.</span></h2>
+        <p class="kicker"><span class="dots">01</span> How it works</p>
+        <h2>Three steps. <em>No maths.</em></h2>
         <p class="sub">From the receipt on the table to everyone paid back, without a calculator or an argument.</p>
         <div class="steps">
-          <article class="step">
-            <div class="n">1</div>
+          <article class="fog magenta">
             <h3>Scan the receipt</h3>
-            <p>Point the camera or import a photo. Splitly reads every line, then you check it and fix anything in a tap.</p>
-            <img src="assets/img/2-review.jpg" alt="The Check items screen listing each dish and its price" loading="lazy">
+            <p>Point the camera or import a photo. Splitly reads every line on your iPhone, then you check it and fix anything in a tap.</p>
+            <div class="inset readout"><div><div class="l">Step</div><div class="v dots">01</div></div><span class="dash"></span><div><div class="l">Lines read</div><div class="v dots">12</div></div></div>
           </article>
-          <article class="step">
-            <div class="n">2</div>
+          <article class="fog sage">
             <h3>Tap who had what</h3>
             <p>Tap faces on each item. Share a dish evenly, by shares or by exact amounts.</p>
-            <img src="assets/img/3-assign.jpg" alt="The Assign screen with people tapped on each dish" loading="lazy">
+            <div class="inset readout"><div><div class="l">Step</div><div class="v dots">02</div></div><span class="dash"></span><div><div class="l">Sorted</div><div class="v dots">9/9</div></div></div>
           </article>
-          <article class="step">
-            <div class="n">3</div>
+          <article class="fog coral">
             <h3>Get paid back</h3>
             <p>Send each person their total, see who has paid, and nudge the rest in one tap.</p>
-            <img src="assets/img/4-summary.jpg" alt="The Summary screen showing what each person owes" loading="lazy">
+            <div class="inset readout"><div><div class="l">Step</div><div class="v dots">03</div></div><span class="dash"></span><div><div class="l">Paid</div><div class="v dots">4/4</div></div></div>
           </article>
         </div>
       </div>
@@ -75,34 +105,32 @@
 
     <section>
       <div class="wrap">
-        <p class="eyebrow">Made to be fair</p>
-        <h2>Everyone pays <span>exactly their share</span></h2>
+        <p class="kicker"><span class="dots">02</span> Made to be fair</p>
+        <h2>Everyone pays <em>exactly their share</em></h2>
         <p class="sub">The small details that usually start the argument are handled for you.</p>
         <div class="bento">
-          <div class="tile wide plum">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M7 15l3-3 3 3 5-6"/></svg></div>
-            <p class="big">0.000</p>
+          <div class="fog plum wide">
             <h3>Exact to the cent</h3>
             <p>Everyone's parts always add up to the bill, to the cent or the millime. Nobody pays a missing cent.</p>
+            <div class="inset readout"><div><div class="l">Left over</div><div class="v dots">0.000</div></div><span class="dash"></span><div><div class="l">Adds up</div><div class="v dots">100%</div></div></div>
           </div>
-          <div class="tile wide lime">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c.8-3.5 3.2-5 6-5s5.2 1.5 6 5M14.5 15.5c2.6-.6 5.3.6 6.5 4.5"/></svg></div>
-            <p class="big">Fair tip</p>
+          <div class="fog ash wide">
             <h3>Tax, service and tip, done right</h3>
             <p>Split them by what each person ordered, or equally. Someone who had nothing pays nothing.</p>
+            <div class="inset readout"><div><div class="l">Had nothing</div><div class="v dots">0.00</div></div><span class="dash"></span><div><div class="l">Tip share</div><div class="v dots">fair</div></div></div>
           </div>
-          <div class="tile">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M7 12h10"/></svg></div>
+          <div class="glasscard">
+            <span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M7 12h10"/></svg></span>
             <h3>Reads the receipt</h3>
             <p>Items, quantities, tax and service, recognised on your iPhone.</p>
           </div>
-          <div class="tile">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4 10.5 14.5M21 4l-6.5 17-4-6.5L4 10.5z"/></svg></div>
+          <div class="glasscard">
+            <span class="round lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg></span>
             <h3>Share anywhere</h3>
             <p>Each person's total with what's in it, through WhatsApp, Messages or any app.</p>
           </div>
-          <div class="tile">
-            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.6 5.7 3.6 9s-1.1 6.3-3.6 9c-2.5-2.7-3.6-5.7-3.6-9S9.5 5.7 12 3z"/></svg></div>
+          <div class="glasscard">
+            <span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.6 5.7 3.6 9s-1.1 6.3-3.6 9c-2.5-2.7-3.6-5.7-3.6-9S9.5 5.7 12 3z"/></svg></span>
             <h3>Seven currencies</h3>
             <p>EUR, TND, USD, GBP, MAD, CHF and CAD, three-decimal dinars included.</p>
           </div>
@@ -112,44 +140,48 @@
 
     <section>
       <div class="wrap">
-        <div class="privacy-band">
-          <div>
-            <p class="eyebrow">Private by design</p>
-            <h2>Your dinners <span>stay on your iPhone</span></h2>
-            <p>Splitly has no account and no server. Receipts are read on your device, and nothing is sent to us or to anyone else.</p>
-            <a class="pill lime" href="privacy.html">Read the privacy policy</a>
+        <div class="night">
+          <div class="privacy-grid">
+            <div>
+              <p class="kicker"><span class="dots">03</span> Private by design</p>
+              <h2>Your dinners <em>stay on your iPhone</em></h2>
+              <p class="sub">Splitly has no account and no server. Receipts are read on your device, and nothing is sent to us or to anyone else.</p>
+              <a class="btn" href="privacy.html">Read the privacy policy <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+            </div>
+            <ul class="checks">
+              <li>Accounts needed <span class="dash"></span><b>0</b></li>
+              <li>Ads, analytics, trackers <span class="dash"></span><b>0</b></li>
+              <li>Data sent to us <span class="dash"></span><b>0</b></li>
+              <li>Encrypted while locked <span class="dash"></span><b>yes</b></li>
+              <li>Taps to delete it all <span class="dash"></span><b>2</b></li>
+            </ul>
           </div>
-          <ul class="checks">
-            <li>No account, no sign-up</li>
-            <li>No ads, no analytics, no tracking</li>
-            <li>Receipts read on your iPhone</li>
-            <li>Encrypted while your iPhone is locked</li>
-            <li>Delete everything in one tap</li>
-          </ul>
         </div>
       </div>
     </section>
 
-    <section>
+    <section style="padding-top:0">
       <div class="wrap">
-        <p class="eyebrow">A closer look</p>
-        <h2>Calm, clear <span>and quick</span></h2>
-        <div class="gallery" tabindex="0" aria-label="Screenshots">
-          <figure><img src="assets/img/1-home.jpg" alt="Home screen with tonight's dinner and recent bills" loading="lazy"><figcaption>Home</figcaption></figure>
-          <figure><img src="assets/img/2-review.jpg" alt="Check items screen" loading="lazy"><figcaption>Check items</figcaption></figure>
-          <figure><img src="assets/img/3-assign.jpg" alt="Assign screen" loading="lazy"><figcaption>Assign</figcaption></figure>
-          <figure><img src="assets/img/4-summary.jpg" alt="Summary screen" loading="lazy"><figcaption>Summary</figcaption></figure>
-          <figure><img src="assets/img/5-whospaid.jpg" alt="Who's paid screen" loading="lazy"><figcaption>Who's paid</figcaption></figure>
+        <div class="night">
+          <p class="kicker"><span class="dots">04</span> A closer look</p>
+          <h2>Calm, clear <em>and quick</em></h2>
+          <div class="stage" tabindex="0" aria-label="Screenshots">
+            <figure><img src="assets/img/1-home.jpg" alt="Home screen with tonight's dinner and recent bills" loading="lazy"><figcaption>Home <span class="dots">01</span></figcaption></figure>
+            <figure><img src="assets/img/2-review.jpg" alt="Check items screen listing each dish and its price" loading="lazy"><figcaption>Check items <span class="dots">02</span></figcaption></figure>
+            <figure><img src="assets/img/3-assign.jpg" alt="Assign screen with people tapped on each dish" loading="lazy"><figcaption>Assign <span class="dots">03</span></figcaption></figure>
+            <figure><img src="assets/img/4-summary.jpg" alt="Summary screen showing what each person owes" loading="lazy"><figcaption>Summary <span class="dots">04</span></figcaption></figure>
+            <figure><img src="assets/img/5-whospaid.jpg" alt="Who's paid screen" loading="lazy"><figcaption>Who's paid <span class="dots">05</span></figcaption></figure>
+          </div>
         </div>
       </div>
     </section>
 
     <div class="wrap cta">
-      <img src="assets/img/icon.png" alt="Splitly app icon">
-      <h2>Splitting the bill <span>shouldn't take longer than the dinner</span></h2>
-      <p class="sub" style="margin-inline:auto">Splitly is free, for iPhone, and coming soon to the App Store.</p>
+      <span class="round"><img src="assets/img/icon.png" alt="Splitly app icon"></span>
+      <h2>Splitting the bill <em>shouldn't take longer than the dinner</em></h2>
+      <p class="sub">Splitly is free, for iPhone, and coming soon to the App Store.</p>
       <div class="actions">
-        <a class="pill dark" href="support.html">Questions? Get support</a>
+        <a class="btn glass" href="support.html">Questions? Get support <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       </div>
     </div>
   </main>

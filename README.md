@@ -10,6 +10,6 @@ https://hamlaouiyassine.github.io/splitly-app/
 This repository holds only the website. The app's source code is not here.
 
 Static HTML and CSS served by GitHub Pages, with no scripts, cookies or analytics.
-The Manrope font is under the SIL Open Font License; see `assets/fonts/OFL.txt`.
+The Manrope and Doto fonts are under the SIL Open Font License; see `assets/fonts/OFL.txt` and `assets/fonts/OFL-Doto.txt`.
 
 © 2026 Yassine Hamlaoui. All rights reserved.

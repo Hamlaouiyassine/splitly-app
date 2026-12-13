@@ -4,31 +4,42 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found · Splitly</title>
-  <meta name="description" content="Help with Splitly: answers to common questions and how to get in touch.">
-  <meta name="theme-color" content="#F5F4F5">
+  <meta name="description" content="Scan a restaurant receipt, tap who had what, and everyone pays exactly their share, tax and tip included. No account, nothing leaves your iPhone.">
+  <meta name="theme-color" content="#EFEDF0">
+  <meta property="og:title" content="Splitly: Split the Bill">
+  <meta property="og:description" content="Scan the receipt, tap who had what, and everyone pays exactly their share. No account, nothing leaves your iPhone.">
+  <meta property="og:image" content="https://hamlaouiyassine.github.io/splitly-app/assets/img/icon.png">
+  <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="/splitly-app/favicon.png">
   <link rel="apple-touch-icon" href="/splitly-app/apple-touch-icon.png">
+  <link rel="preload" href="/splitly-app/assets/fonts/Doto.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/splitly-app/assets/style.css">
 </head>
 <body>
-  <div class="bloom" aria-hidden="true"></div>
+  <div class="haze" aria-hidden="true"></div>
 
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="/splitly-app/"><img src="/splitly-app/assets/img/icon.png" alt=""><span>Splitly</span></a>
-      <nav class="nav" aria-label="Main">
-        <a href="/splitly-app/#how" class="hide-sm">How it works</a>
+      <a class="brand" href="/splitly-app/" aria-label="Splitly home"><span class="round"><img src="/splitly-app/assets/img/icon.png" alt=""></span><span>Splitly</span></a>
+      <nav class="navpill" aria-label="Main">
+        <a href="/splitly-app/">Home</a>
         <a href="/splitly-app/privacy.html">Privacy</a>
         <a href="/splitly-app/support.html">Support</a>
       </nav>
+      <a class="round lime end" href="/splitly-app/support.html#contact" aria-label="Contact support">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg>
+      </a>
     </div>
   </header>
 
-  <main class="wrap cta" style="padding-top:120px">
-    <img src="/splitly-app/assets/img/icon.png" alt="Splitly app icon">
-    <h2>This page <span>isn't on the bill</span></h2>
-    <p class="sub" style="margin-inline:auto">The page you were looking for doesn't exist or has moved.</p>
-    <div class="actions"><a class="pill lime" href="/splitly-app/">Back to Splitly</a></div>
+  <main class="wrap cta" style="padding-top:90px">
+    <div class="fog sage" style="max-width:520px;margin:0 auto 40px;text-align:left">
+      <p class="title">Page not found</p>
+      <div class="inset readout" style="margin-top:22px"><div><div class="l">Error</div><div class="v dots">404</div></div><span class="dash"></span><div><div class="l">On the bill</div><div class="v dots">0.00</div></div></div>
+    </div>
+    <h2>This page <em>isn't on the bill</em></h2>
+    <p class="sub">The page you were looking for doesn't exist or has moved.</p>
+    <div class="actions"><a class="btn" href="/splitly-app/">Back to Splitly <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
   </main>
 </body>
 </html>
