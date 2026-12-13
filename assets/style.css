@@ -291,7 +291,8 @@ footer nav a:hover { background: #fff; color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .cap, .btn { transition: none; } }
 
 /* Tighter readout in the narrow hero card */
-.stack .row .readout .v { font-size: 30px; }
+.stack .row .readout .v { font-size: clamp(22px, 2.3vw, 30px); white-space: nowrap; }
+@media (min-width: 641px) and (max-width: 1200px) { .stack .row { grid-template-columns: 1fr 84px 84px; } .stack .row .fog .title { font-size: 19px; } }
 .stack .row .readout { gap: 8px; padding-inline: 18px; }
 .stack .row .dash::before, .stack .row .dash::after { display: none; }
 
