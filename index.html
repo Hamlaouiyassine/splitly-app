@@ -5,15 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Splitly: Split the Bill</title>
   <meta name="description" content="Scan a restaurant receipt, tap who had what, and everyone pays exactly their share, tax and tip included. No account, nothing leaves your iPhone.">
-  <meta name="theme-color" content="#EFEDF0">
+  <meta name="theme-color" content="#050506">
   <meta property="og:title" content="Splitly: Split the Bill">
   <meta property="og:description" content="Scan the receipt, tap who had what, and everyone pays exactly their share. No account, nothing leaves your iPhone.">
-  <meta property="og:image" content="https://hamlaouiyassine.github.io/splitly-app/assets/img/icon.png">
+  <meta property="og:image" content="https://hamlaouiyassine.github.io/splitly-app/assets/img/share.jpg">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/Doto.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="preload" href="assets/fonts/Inter.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/style.css?v=2">
+  <script src="assets/orb.js" defer></script>
 </head>
 <body>
   <div class="haze" aria-hidden="true"></div>
@@ -26,7 +27,7 @@
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
       </nav>
-      <a class="round lime end" href="support.html" aria-label="Contact support">
+      <a class="round end" href="support.html" aria-label="Contact support">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg>
       </a>
     </div>
@@ -44,36 +45,14 @@
         </div>
       </div>
 
-      <div class="stack" aria-label="Example of a dinner split in Splitly" role="img">
-        <div class="row">
-          <div class="fog magenta">
-            <p class="title">Café Jasmin · tonight</p>
-            <div class="inset readout">
-              <div><div class="l">Still to pay</div><div class="v dots">73.819</div></div>
-              <span class="dash"></span>
-              <div><div class="l">Paid</div><div class="v dots">2/4</div></div>
-            </div>
-          </div>
-          <span class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Open</span>
-          <span class="cap lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg>Nudge</span>
-        </div>
-        <div class="fog sage">
-          <p class="title">Sidi Bou Pizza</p>
-          <div class="avatars"><span style="background:#CDEB8F">YO</span><span style="background:#FFA287">Y</span><span style="background:#93CDF5">K</span></div>
-          <div class="flow">
-            <div class="ring" style="width:150px;height:150px;left:-4px;top:-11px"></div>
-            <div class="who">Yasmine</div>
-            <div class="arrow"></div>
-            <div class="to">Paid you back</div>
-          </div>
-        </div>
-        <div class="fog coral">
-          <p class="title">Le Petit Bistro</p>
-          <div class="inset readout" style="margin-top:22px">
-            <div><div class="l">3 Dec</div><div class="v dots">5/5</div></div>
-            <span class="dash"></span>
-            <div><div class="l">Total</div><div class="v dots">166.30</div></div>
-          </div>
+      <div class="live">
+        <splitly-orb state="ready" size="340" aria-hidden="true"></splitly-orb>
+        <div class="card lit owed" role="img" aria-label="Example from Splitly: two friends still owe you 34.430 dinars of an 85.500 bill, 2 of 4 have paid">
+          <div class="who">Tonight · <b>Dar El Jeld</b></div>
+          <div class="say">Two friends <span>still owe you</span></div>
+          <div class="sum"><span><b>34.430</b> DT</span><span>Bill total <i>85.500</i> DT</span></div>
+          <div class="bar"><span class="on" style="flex:27.9"></span><span class="on" style="flex:23.2"></span><span style="flex:21.1"></span><span style="flex:13.3"></span></div>
+          <div class="ends"><span>2 of 4 paid</span><b>Nudge Lina, Omar →</b></div>
         </div>
       </div>
     </div>
@@ -84,20 +63,20 @@
         <h2>Three steps. <em>No maths.</em></h2>
         <p class="sub">From the receipt on the table to everyone paid back, without a calculator or an argument.</p>
         <div class="steps">
-          <article class="fog magenta">
+          <article class="card">
+            <div class="show"><splitly-orb state="signing" size="150" aria-hidden="true"></splitly-orb></div>
             <h3>Scan the receipt</h3>
             <p>Point the camera or import a photo. Splitly reads every line on your iPhone, then you check it and fix anything in a tap.</p>
-            <div class="inset readout"><div><div class="l">Step</div><div class="v dots">01</div></div><span class="dash"></span><div><div class="l">Lines read</div><div class="v dots">12</div></div></div>
           </article>
-          <article class="fog sage">
+          <article class="card">
+            <div class="show" aria-hidden="true"><div class="faces"><span class="face" style="background:#DCE9B4">YO</span><span class="face" style="background:#F1C6B2">SA</span><span class="face off">LI</span><span class="face off">OM</span></div></div>
             <h3>Tap who had what</h3>
-            <p>Tap faces on each item. Share a dish evenly, by shares or by exact amounts.</p>
-            <div class="inset readout"><div><div class="l">Step</div><div class="v dots">02</div></div><span class="dash"></span><div><div class="l">Sorted</div><div class="v dots">9/9</div></div></div>
+            <p>Tap faces on each item. Share a dish evenly, by shares or by exact amounts. Nobody had it? Remove it.</p>
           </article>
-          <article class="fog coral">
+          <article class="card">
+            <div class="show" aria-hidden="true"><div class="pct"><svg viewBox="0 0 138 138" fill="none" stroke-width="4" stroke-linecap="round"><circle cx="69" cy="69" r="65" stroke="#29292E"/><circle cx="69" cy="69" r="65" stroke="#E0F360" pathLength="100" stroke-dasharray="59 100"/></svg><b>59%</b>paid</div></div>
             <h3>Get paid back</h3>
             <p>Send each person their total, see who has paid, and nudge the rest in one tap.</p>
-            <div class="inset readout"><div><div class="l">Step</div><div class="v dots">03</div></div><span class="dash"></span><div><div class="l">Paid</div><div class="v dots">4/4</div></div></div>
           </article>
         </div>
       </div>
@@ -109,27 +88,27 @@
         <h2>Everyone pays <em>exactly their share</em></h2>
         <p class="sub">The small details that usually start the argument are handled for you.</p>
         <div class="bento">
-          <div class="fog plum wide">
+          <div class="card lit wide">
             <h3>Exact to the cent</h3>
             <p>Everyone's parts always add up to the bill, to the cent or the millime. Nobody pays a missing cent.</p>
-            <div class="inset readout"><div><div class="l">Left over</div><div class="v dots">0.000</div></div><span class="dash"></span><div><div class="l">Adds up</div><div class="v dots">100%</div></div></div>
+            <div class="inset readout"><div><div class="l">Left over</div><div class="v dots">0.000</div></div><span class="dash"></span><div><div class="l">Bill 78.000 + tip 7.500</div><div class="v dots">85.500</div></div></div>
           </div>
-          <div class="fog ash wide">
+          <div class="card wide">
             <h3>Tax, service and tip, done right</h3>
             <p>Split them by what each person ordered, or equally. Someone who had nothing pays nothing.</p>
-            <div class="inset readout"><div><div class="l">Had nothing</div><div class="v dots">0.00</div></div><span class="dash"></span><div><div class="l">Tip share</div><div class="v dots">fair</div></div></div>
+            <div class="inset readout"><div><div class="l">Had nothing</div><div class="v dots">0.00</div></div><span class="dash"></span><div><div class="l">Tip share</div><div class="v dots">0.00</div></div></div>
           </div>
-          <div class="glasscard">
+          <div class="card">
             <span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M7 12h10"/></svg></span>
             <h3>Reads the receipt</h3>
             <p>Items, quantities, tax and service, recognised on your iPhone.</p>
           </div>
-          <div class="glasscard">
-            <span class="round lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg></span>
+          <div class="card">
+            <span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg></span>
             <h3>Share anywhere</h3>
             <p>Each person's total with what's in it, through WhatsApp, Messages or any app.</p>
           </div>
-          <div class="glasscard">
+          <div class="card">
             <span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.6 5.7 3.6 9s-1.1 6.3-3.6 9c-2.5-2.7-3.6-5.7-3.6-9S9.5 5.7 12 3z"/></svg></span>
             <h3>Seven currencies</h3>
             <p>EUR, TND, USD, GBP, MAD, CHF and CAD, three-decimal dinars included.</p>
@@ -140,44 +119,40 @@
 
     <section>
       <div class="wrap">
-        <div class="night">
-          <div class="privacy-grid">
+        <div class="privacy-grid">
             <div>
               <p class="kicker"><span class="dots">03</span> Private by design</p>
               <h2>Your dinners <em>stay on your iPhone</em></h2>
-              <p class="sub">Splitly has no account and no server. Receipts are read on your device, and nothing is sent to us or to anyone else.</p>
+              <p class="sub">Splitly has no account and no server. Receipts are read on your iPhone and kept there with the dinner. Nothing is sent to us or to anyone else.</p>
               <a class="btn" href="privacy.html">Read the privacy policy <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
             </div>
             <ul class="checks">
-              <li>Accounts needed <span class="dash"></span><b>0</b></li>
-              <li>Ads, analytics, trackers <span class="dash"></span><b>0</b></li>
-              <li>Data sent to us <span class="dash"></span><b>0</b></li>
-              <li>Encrypted while locked <span class="dash"></span><b>yes</b></li>
-              <li>Taps to delete it all <span class="dash"></span><b>2</b></li>
+              <li>Accounts needed <b>0</b></li>
+              <li>Ads, analytics, trackers <b>0</b></li>
+              <li>Data sent to us <b>0</b></li>
+              <li>Encrypted while locked <b>yes</b></li>
+              <li>Taps to delete it all <b>2</b></li>
             </ul>
           </div>
-        </div>
       </div>
     </section>
 
-    <section style="padding-top:0">
+    <section>
       <div class="wrap">
-        <div class="night">
           <p class="kicker"><span class="dots">04</span> A closer look</p>
           <h2>Calm, clear <em>and quick</em></h2>
           <div class="stage" tabindex="0" aria-label="Screenshots">
-            <figure><img src="assets/img/1-home.jpg" alt="Home screen with tonight's dinner and recent bills" loading="lazy"><figcaption>Home <span class="dots">01</span></figcaption></figure>
-            <figure><img src="assets/img/2-review.jpg" alt="Check items screen listing each dish and its price" loading="lazy"><figcaption>Check items <span class="dots">02</span></figcaption></figure>
-            <figure><img src="assets/img/3-assign.jpg" alt="Assign screen with people tapped on each dish" loading="lazy"><figcaption>Assign <span class="dots">03</span></figcaption></figure>
-            <figure><img src="assets/img/4-summary.jpg" alt="Summary screen showing what each person owes" loading="lazy"><figcaption>Summary <span class="dots">04</span></figcaption></figure>
-            <figure><img src="assets/img/5-whospaid.jpg" alt="Who's paid screen" loading="lazy"><figcaption>Who's paid <span class="dots">05</span></figcaption></figure>
+            <figure><img src="assets/img/1-home.jpg" width="660" height="1434" alt="Home screen with tonight's dinner, who still owes, and the orb to tap to scan" loading="lazy"><figcaption>Home</figcaption></figure>
+            <figure><img src="assets/img/2-review.jpg" width="660" height="1434" alt="Check items screen listing each dish and its price" loading="lazy"><figcaption>Check items</figcaption></figure>
+            <figure><img src="assets/img/3-assign.jpg" width="660" height="1434" alt="Assign screen with people tapped on each dish" loading="lazy"><figcaption>Assign items</figcaption></figure>
+            <figure><img src="assets/img/4-summary.jpg" width="660" height="1434" alt="Summary screen showing what each person owes" loading="lazy"><figcaption>Summary</figcaption></figure>
+            <figure><img src="assets/img/5-whospaid.jpg" width="660" height="1434" alt="Who's paid screen" loading="lazy"><figcaption>Who's paid</figcaption></figure>
           </div>
-        </div>
       </div>
     </section>
 
     <div class="wrap cta">
-      <span class="round"><img src="assets/img/icon.png" alt="Splitly app icon"></span>
+      <splitly-orb state="signing" size="150" aria-hidden="true"></splitly-orb>
       <h2>Splitting the bill <em>shouldn't take longer than the dinner</em></h2>
       <p class="sub">Splitly is free, for iPhone, and coming soon to the App Store.</p>
       <div class="actions">
