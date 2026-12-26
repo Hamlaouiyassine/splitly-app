@@ -9,7 +9,7 @@ https://hamlaouiyassine.github.io/splitly-app/
 
 This repository holds only the website. The app's source code is not here.
 
-Static pages served by GitHub Pages, with no cookies or analytics. The one script, `assets/orb.js`, only draws the moving orb.
+Static pages served by GitHub Pages, with no cookies or analytics. The scripts only draw: `assets/orb.js` is the moving orb, `assets/screens.js` lays the moving screens (`assets/live.html`) over the still pictures.
 The Inter font is under the SIL Open Font License; see `assets/fonts/OFL-Inter.txt`.
 
 © 2026 Yassine Hamlaoui. All rights reserved.

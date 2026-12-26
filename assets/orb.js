@@ -105,7 +105,7 @@
 
   const live = new Set(), reduced = matchMedia("(prefers-reduced-motion: reduce)");
   let raf = 0, last = 0;
-  const tick = (now) => { const dt = Math.min(0.05, (now - last) / 1000); last = now; live.forEach((o) => o.step(dt)); raf = live.size ? requestAnimationFrame(tick) : 0; };
+  const tick = (now) => { const dt = Math.min(0.05, Math.max(0, (now - last) / 1000)); last = now; live.forEach((o) => o.step(dt)); raf = live.size ? requestAnimationFrame(tick) : 0; };
 
   class SplitlyOrb extends HTMLElement {
     static observedAttributes = ["state"];
